@@ -15,6 +15,7 @@ import lombok.*;
 @Builder
 public class Book {
   @Id private UUID id;
+  private String isbn;
   private String title;
   private String author;
   private String description;
