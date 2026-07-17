@@ -14,7 +14,7 @@ public class BookController {
   }
 
   @GetMapping("/books")
-  public String searchBook(@RequestParam String isbn) {
+  public String searchBook(@RequestParam("isbn") String isbn) {
     return googleBooksService.getBookFromGoogle(isbn);
   }
 }
